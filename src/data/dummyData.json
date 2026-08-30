@@ -1,0 +1,145 @@
+{
+  "users": {
+    "john_doe": {
+      "id": "user_001",
+      "name": "John Doe",
+      "username": "john_doe",
+      "avatar": "https://i.pravatar.cc/150?u=john_doe",
+      "messages": [
+        {
+          "id": "msg_1",
+          "type": "text",
+          "sender": "them",
+          "timestamp": "2026-08-25T14:20:00Z",
+          "text": "Hey! Did you see my latest post?"
+        },
+        {
+          "id": "msg_2",
+          "type": "text",
+          "sender": "me",
+          "timestamp": "2026-08-25T14:25:00Z",
+          "text": "Yeah, it was awesome!"
+        },
+        {
+          "id": "msg_3",
+          "type": "photo",
+          "sender": "them",
+          "timestamp": "2026-08-26T09:15:00Z",
+          "media": {
+            "url": "https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=400&q=80",
+            "width": 800,
+            "height": 600
+          }
+        },
+        {
+          "id": "msg_4",
+          "type": "reaction",
+          "sender": "me",
+          "timestamp": "2026-08-26T09:20:00Z",
+          "text": "❤️"
+        },
+        {
+          "id": "msg_5",
+          "type": "audio",
+          "sender": "them",
+          "timestamp": "2026-08-27T18:40:00Z",
+          "media": {
+            "duration": 45
+          }
+        },
+        {
+          "id": "msg_6",
+          "type": "reel",
+          "sender": "me",
+          "timestamp": "2026-08-28T11:10:00Z",
+          "text": "Watch this!",
+          "media": {
+            "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+            "thumbnail": "https://images.unsplash.com/photo-1576158113928-4c240eaaf360?w=400&q=80"
+          },
+          "metadata": {
+            "creator": "@nature_daily"
+          }
+        },
+        {
+          "id": "msg_7",
+          "type": "video_call",
+          "sender": "me",
+          "timestamp": "2026-08-28T22:00:00Z",
+          "metadata": {
+            "status": "Missed call"
+          }
+        },
+        {
+          "id": "msg_8",
+          "type": "audio_call",
+          "sender": "them",
+          "timestamp": "2026-08-29T10:12:00Z",
+          "metadata": {
+            "status": "Completed",
+            "duration": "12 minutes"
+          }
+        },
+        {
+          "id": "msg_9",
+          "type": "shared_post",
+          "sender": "them",
+          "timestamp": "2026-08-29T11:00:00Z",
+          "media": {
+            "thumbnail": "https://images.unsplash.com/photo-1549298916-f52d724204b4?w=400&q=80"
+          },
+          "metadata": {
+            "creator": "@architecture_hunter",
+            "caption": "Beautiful modern interior..."
+          }
+        },
+        {
+          "id": "msg_10",
+          "type": "unknown",
+          "sender": "me",
+          "timestamp": "2026-08-29T11:15:00Z",
+          "text": "Something unsupported"
+        }
+      ]
+    },
+    "jane_smith": {
+      "id": "user_002",
+      "name": "Jane Smith",
+      "username": "jane.smith",
+      "avatar": "https://i.pravatar.cc/150?u=jane_smith",
+      "messages": [
+        {
+          "id": "msg_201",
+          "type": "text",
+          "sender": "them",
+          "timestamp": "2026-08-29T12:00:00Z",
+          "text": "Let's catch up soon!"
+        }
+      ]
+    },
+    "alex_p": {
+      "id": "user_003",
+      "name": "Alex",
+      "username": "alexp",
+      "avatar": "https://i.pravatar.cc/150?u=alexp",
+      "messages": [
+        {
+          "id": "msg_301",
+          "type": "text",
+          "sender": "me",
+          "timestamp": "2026-08-20T08:00:00Z",
+          "text": "Here are the photos from yesterday."
+        },
+        {
+          "id": "msg_302",
+          "type": "photo",
+          "sender": "me",
+          "timestamp": "2026-08-20T08:01:00Z",
+          "media": {
+            "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&q=80"
+          }
+        }
+      ]
+    }
+  }
+}
